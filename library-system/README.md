@@ -3,7 +3,7 @@
 A console-based Java 17+ application to manage books and members.
 
 ## Features
-- Catalog listing, keyword search (title/author), genre statistics
+- Catalog listing, keyword search (title/author), genre statistics.
 - Issue / return books with business rules (no double-issue, max 2 books per member)
 - Custom checked exception, enums, collections, Streams, Optional, switch expressions
 - Dependency-free unit tests
